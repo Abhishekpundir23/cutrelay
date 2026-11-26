@@ -1,0 +1,102 @@
+{
+  "case": "sintel-dialogue",
+  "method": "visual-sequence-v1",
+  "sample_fps": 4,
+  "media_sha256": {
+    "old": "7d23b55ad13efb43a1065da05af0db4c9b1e6c3c70115f0a1a586b5da32f9d5f",
+    "new": "bf6d1a35e5c14c420a63238af8a31154b50603624cafa723a10af8f2b5de43ae"
+  },
+  "picture": {
+    "new_duration_ms": 65000,
+    "retained_duration_ms": 59000,
+    "inserted_duration_ms": 6000,
+    "grid_ms": 50,
+    "offset_tolerance_ms": 0,
+    "outcomes_ms": {
+      "exact_unique": 51500,
+      "correctly_unmapped_insert": 6000,
+      "missed_transfer": 7500,
+      "wrong_unique": 0,
+      "ambiguous_including_correct": 0,
+      "ambiguous_excluding_correct": 0,
+      "mapped_insert": 0
+    },
+    "all_cells_exact_fraction": 0.88462,
+    "retained_unique_recall": 0.87288,
+    "candidate_precision": 1.0,
+    "any_correct_candidate_recall": 0.87288,
+    "placement_recall": [
+      {
+        "old_start_ms": 31000,
+        "new_start_ms": 0,
+        "exact_unique_ms": 8000,
+        "duration_ms": 12000
+      },
+      {
+        "old_start_ms": 0,
+        "new_start_ms": 18000,
+        "exact_unique_ms": 18000,
+        "duration_ms": 18000
+      },
+      {
+        "old_start_ms": 23000,
+        "new_start_ms": 36000,
+        "exact_unique_ms": 7750,
+        "duration_ms": 8000
+      },
+      {
+        "old_start_ms": 43000,
+        "new_start_ms": 44000,
+        "exact_unique_ms": 10750,
+        "duration_ms": 14000
+      },
+      {
+        "old_start_ms": 2000,
+        "new_start_ms": 58000,
+        "exact_unique_ms": 7000,
+        "duration_ms": 7000
+      }
+    ]
+  },
+  "tracks": {
+    "en.srt": {
+      "total": 12,
+      "oracle_eligible": 8,
+      "automatic": 5,
+      "correct_automatic": 5,
+      "incorrect_automatic": 0,
+      "sent_to_review": 7,
+      "eligible_sent_to_review": 3,
+      "incorrect_automatic_ids": []
+    },
+    "es.srt": {
+      "total": 12,
+      "oracle_eligible": 8,
+      "automatic": 5,
+      "correct_automatic": 5,
+      "incorrect_automatic": 0,
+      "sent_to_review": 7,
+      "eligible_sent_to_review": 3,
+      "incorrect_automatic_ids": []
+    },
+    "notes.json": {
+      "total": 4,
+      "oracle_eligible": 1,
+      "automatic": 0,
+      "correct_automatic": 0,
+      "incorrect_automatic": 0,
+      "sent_to_review": 4,
+      "eligible_sent_to_review": 1,
+      "incorrect_automatic_ids": []
+    }
+  },
+  "audio_check": {
+    "status": "compared",
+    "flagged_intervals": 0
+  },
+  "verified_automatic_export_counts": {
+    "en.srt": 5,
+    "es.srt": 5,
+    "notes.json": 0
+  }
+}

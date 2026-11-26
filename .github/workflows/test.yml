@@ -1,0 +1,33 @@
+name: CutRelay tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: python -m pip install -e .
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/build_demo.py && git diff --exit-code -- docs/index.html docs/demo/project.json
+      - name: Reproduce the public handoff
+        run: |
+          cutrelay compare docs/demo/original.mp4 docs/demo/recut.mp4 --track docs/demo/en.srt --track docs/demo/es.srt --notes docs/demo/notes.json --check-audio -o "$RUNNER_TEMP/handoff"
+          python benchmarks/score.py benchmarks/truth.json "$RUNNER_TEMP/handoff/change-map.json" --project "$RUNNER_TEMP/handoff/project.json" --sources docs/demo > "$RUNNER_TEMP/result.json"
+          python scripts/check_score.py "$RUNNER_TEMP/result.json"
+      - name: Exercise the offline browser and batch export
+        if: matrix.python == '3.12'
+        env:
+          CUTRELAY_CHROME_CHANNEL: chrome
+        run: |
+          python -m pip install -e '.[browser-tests]'
+          command -v google-chrome || python -m playwright install --with-deps chrome
+          python scripts/browser_check.py

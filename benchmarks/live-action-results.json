@@ -1,0 +1,313 @@
+{
+  "source": {
+    "title": "Tears of Steel",
+    "credit": "(CC) Blender Foundation | mango.blender.org",
+    "license": "Creative Commons Attribution 3.0",
+    "license_source": "https://mango.blender.org/about/",
+    "download_page": "https://mango.blender.org/download/",
+    "url": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+    "sha256": "efa9062d9cdb7a338e40ad530dfdf234806743f29ae6a1a136b97ece4e588e8f",
+    "video_stream": {
+      "width": 1280,
+      "height": 534,
+      "avg_frame_rate": "24/1",
+      "time_base": "1/24",
+      "nb_frames": "17620"
+    }
+  },
+  "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "matcher_sha256": "018166e6152b7c119e6b9e9916b0528c4a794e996aecba0fd80b727d24195891",
+  "excerpt_start_s": 205,
+  "excerpt_frames": 1728,
+  "insert_start_s": 345,
+  "edits_old_start_and_frame_count": [
+    [
+      421,
+      347
+    ],
+    [
+      36,
+      289
+    ],
+    [
+      null,
+      103
+    ],
+    [
+      1096,
+      331
+    ],
+    [
+      1574,
+      146
+    ],
+    [
+      481,
+      167
+    ]
+  ],
+  "sample_fps": 4,
+  "target_frames": 1383,
+  "picture_frame_centers": {
+    "retained_unique_le_125ms": 1107,
+    "retained_unique_125_to_250ms": 0,
+    "retained_unique_over_250ms": 5,
+    "retained_ambiguous": 0,
+    "retained_abstained": 168,
+    "insert_mapped": 1,
+    "insert_abstained": 102
+  },
+  "wrong_unique_over_250ms": [
+    {
+      "target_frame": 347,
+      "expected_source_ms": 1520.833,
+      "predicted_source_ms": 31979.167
+    },
+    {
+      "target_frame": 1068,
+      "expected_source_ms": 59395.833,
+      "predicted_source_ms": 65520.833
+    },
+    {
+      "target_frame": 1069,
+      "expected_source_ms": 59437.5,
+      "predicted_source_ms": 65562.5
+    },
+    {
+      "target_frame": 1216,
+      "expected_source_ms": 20062.5,
+      "predicted_source_ms": 71687.5
+    },
+    {
+      "target_frame": 1217,
+      "expected_source_ms": 20104.167,
+      "predicted_source_ms": 71729.167
+    }
+  ],
+  "synthetic_notes": {
+    "total": 36,
+    "eligible": 17,
+    "correct_automatic_125ms": 13,
+    "incorrect_automatic_125ms": 0,
+    "sent_to_review": 23,
+    "notes": [
+      {
+        "start_ms": 1000,
+        "eligible": false,
+        "status": "crossing",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 3000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 5000,
+        "eligible": true,
+        "status": "crossing",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 7000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 9000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 11000,
+        "eligible": true,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 13000,
+        "eligible": false,
+        "status": "crossing",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 15000,
+        "eligible": false,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 17000,
+        "eligible": false,
+        "status": "crossing",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 19000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 21000,
+        "eligible": false,
+        "status": "ambiguous",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 23000,
+        "eligible": false,
+        "status": "ambiguous",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 25000,
+        "eligible": false,
+        "status": "ambiguous",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 27000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 29000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 31000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 33000,
+        "eligible": false,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 35000,
+        "eligible": false,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 37000,
+        "eligible": false,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 39000,
+        "eligible": false,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 41000,
+        "eligible": false,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 43000,
+        "eligible": false,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 45000,
+        "eligible": false,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 47000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 49000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 51000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 53000,
+        "eligible": true,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 55000,
+        "eligible": true,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 57000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 59000,
+        "eligible": false,
+        "status": "crossing",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 61000,
+        "eligible": false,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 63000,
+        "eligible": false,
+        "status": "unmatched",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 65000,
+        "eligible": false,
+        "status": "crossing",
+        "automatic_correct_125ms": null
+      },
+      {
+        "start_ms": 67000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 69000,
+        "eligible": true,
+        "status": "mapped",
+        "automatic_correct_125ms": true
+      },
+      {
+        "start_ms": 71000,
+        "eligible": false,
+        "status": "crossing",
+        "automatic_correct_125ms": null
+      }
+    ]
+  },
+  "limits": "One 72s excerpt of a live-action/VFX film, transformed by hard cuts, resolution change and recompression. Each target frame center has one vote; wrong timings and abstentions are included. The notes are synthetic."
+}

@@ -1,0 +1,45 @@
+{
+  "name": "sintel-dialogue",
+  "film_start_ms": 104000,
+  "old_duration_ms": 57000,
+  "new_duration_ms": 65000,
+  "segments": [
+    {
+      "old_start_ms": 31000,
+      "old_end_ms": 43000,
+      "new_start_ms": 0,
+      "new_end_ms": 12000
+    },
+    {
+      "old_start_ms": 0,
+      "old_end_ms": 18000,
+      "new_start_ms": 18000,
+      "new_end_ms": 36000
+    },
+    {
+      "old_start_ms": 23000,
+      "old_end_ms": 31000,
+      "new_start_ms": 36000,
+      "new_end_ms": 44000
+    },
+    {
+      "old_start_ms": 43000,
+      "old_end_ms": 57000,
+      "new_start_ms": 44000,
+      "new_end_ms": 58000
+    },
+    {
+      "old_start_ms": 2000,
+      "old_end_ms": 9000,
+      "new_start_ms": 58000,
+      "new_end_ms": 65000
+    }
+  ],
+  "inserts": [
+    {
+      "new_start_ms": 12000,
+      "new_end_ms": 18000,
+      "film_start_ms": 77000
+    }
+  ]
+}

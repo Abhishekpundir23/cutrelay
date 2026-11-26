@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mix-01",
+    "text": "Check the dialogue level on the first line.",
+    "start_ms": 3300,
+    "end_ms": 6200
+  },
+  {
+    "id": "edit-02",
+    "text": "Let the reaction play through the end of this line.",
+    "start_ms": 17750,
+    "end_ms": 20800
+  },
+  {
+    "id": "sub-03",
+    "text": "Check subtitle readability on the short reply.",
+    "start_ms": 21250,
+    "end_ms": 22300
+  },
+  {
+    "id": "grade-04",
+    "text": "Match the warmth of the close-up.",
+    "start_ms": 31200,
+    "end_ms": 33300
+  }
+]

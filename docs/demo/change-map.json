@@ -1,0 +1,75 @@
+{
+  "schema": "cutrelay.map.v1",
+  "sample_fps": 4,
+  "old": {
+    "name": "original.mp4",
+    "duration_ms": 57000,
+    "sha256": "7d23b55ad13efb43a1065da05af0db4c9b1e6c3c70115f0a1a586b5da32f9d5f",
+    "size_bytes": 2261944,
+    "sample_sha256": "c4bcff8a013d9632b89b8dbf88195c1206de4ee7129bfab83ae850aed8a83b60"
+  },
+  "new": {
+    "name": "recut.mp4",
+    "duration_ms": 65000,
+    "sha256": "bf6d1a35e5c14c420a63238af8a31154b50603624cafa723a10af8f2b5de43ae",
+    "size_bytes": 1408832,
+    "sample_sha256": "85cf1f679534dfaff42b99f8ee3687a4fa252d90067a3d5c6b66091edc6810e4"
+  },
+  "segments": [
+    {
+      "old_start_ms": 0,
+      "old_end_ms": 18000,
+      "new_start_ms": 18000,
+      "new_end_ms": 36000,
+      "score": 0.9985
+    },
+    {
+      "old_start_ms": 2000,
+      "old_end_ms": 9000,
+      "new_start_ms": 58000,
+      "new_end_ms": 65000,
+      "score": 0.9984
+    },
+    {
+      "old_start_ms": 23000,
+      "old_end_ms": 30750,
+      "new_start_ms": 36000,
+      "new_end_ms": 43750,
+      "score": 0.9984
+    },
+    {
+      "old_start_ms": 35000,
+      "old_end_ms": 43000,
+      "new_start_ms": 4000,
+      "new_end_ms": 12000,
+      "score": 0.9986
+    },
+    {
+      "old_start_ms": 46000,
+      "old_end_ms": 52500,
+      "new_start_ms": 47000,
+      "new_end_ms": 53500,
+      "score": 0.9985
+    },
+    {
+      "old_start_ms": 52750,
+      "old_end_ms": 57000,
+      "new_start_ms": 53750,
+      "new_end_ms": 58000,
+      "score": 0.9974
+    }
+  ],
+  "method": {
+    "name": "visual-sequence-v1",
+    "boundary_resolution_ms": 250,
+    "score": "1 minus mean absolute luminance and color feature error divided by 255",
+    "limits": "Constant playback speed; short, still, or visually indistinct footage can remain unmapped."
+  },
+  "audio": {
+    "method": "mono-spectral-change-v1",
+    "status": "compared",
+    "differences": [],
+    "minimum_difference_ms": 750,
+    "compared_pair_ms": 51500
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "source_sha256": "7d23b55ad13efb43a1065da05af0db4c9b1e6c3c70115f0a1a586b5da32f9d5f",
+  "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "source_fps": 24,
+  "analysis_fps": 4,
+  "target_frames": 990,
+  "edits_old_start_and_frame_count": [
+    [
+      293,
+      228
+    ],
+    [
+      1010,
+      169
+    ],
+    [
+      null,
+      77
+    ],
+    [
+      63,
+      192
+    ],
+    [
+      706,
+      190
+    ],
+    [
+      293,
+      134
+    ]
+  ],
+  "audio_replacement_target_frame_ranges": [
+    [
+      57,
+      153
+    ],
+    [
+      691,
+      787
+    ]
+  ],
+  "picture_frame_centers": {
+    "retained_unique_exact": 0,
+    "retained_unique_le_125ms": 616,
+    "retained_unique_125_to_250ms": 0,
+    "retained_unique_over_250ms": 2,
+    "retained_ambiguous": 0,
+    "retained_abstained": 295,
+    "insert_mapped": 0,
+    "insert_abstained": 77
+  },
+  "unique_errors_above_250ms": [
+    {
+      "target_frame": 856,
+      "target_ms": 35687.5,
+      "expected_source_ms": 12229.167,
+      "predicted_source_ms": 37437.5
+    },
+    {
+      "target_frame": 857,
+      "target_ms": 35729.167,
+      "expected_source_ms": 12270.833,
+      "predicted_source_ms": 37479.167
+    }
+  ],
+  "audio_frame_centers": {
+    "visually_covered": 618,
+    "replaced": 192,
+    "replaced_covered": 96,
+    "replaced_visual_abstention": 96,
+    "control_false_flag": 0,
+    "changed_true_flag": 87,
+    "changed_false_flag": 3
+  },
+  "altered_audio_flag_intervals_ms": [
+    [
+      2250,
+      6000
+    ]
+  ],
+  "analyzer_sha256": {
+    "matcher.py": "93dde9684324b3819e873385d9c77d6a88c3fe988d43376ed2bb19341d3a83f9",
+    "audio.py": "b285710e86b27259d62da3c9a409c13b5edd9148e9ad3b1361e889cc9d18f997"
+  },
+  "method": "Each output frame center gets one vote. Exact is a subset of within 125ms. Multiple source times count as ambiguous. A frame is audio-flagged if any visually mapped trajectory flags its target time.",
+  "limits": "One excerpt, one recut, and two 4s tone replacements. This tests acoustic change against preserved audio, not the detection of subtle dialogue edits."
+}

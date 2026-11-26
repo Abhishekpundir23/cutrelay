@@ -1,0 +1,417 @@
+{
+  "schema": "cutrelay.project.v1",
+  "project_id": "a3a60b6886884bb4432b2635022258e2589dc08b45cf4622f4773d2b15485f97",
+  "title": "Sintel · Dialogue recut",
+  "map": {
+    "schema": "cutrelay.map.v1",
+    "sample_fps": 4,
+    "old": {
+      "name": "original.mp4",
+      "duration_ms": 57000,
+      "sha256": "7d23b55ad13efb43a1065da05af0db4c9b1e6c3c70115f0a1a586b5da32f9d5f",
+      "size_bytes": 2261944,
+      "sample_sha256": "c4bcff8a013d9632b89b8dbf88195c1206de4ee7129bfab83ae850aed8a83b60"
+    },
+    "new": {
+      "name": "recut.mp4",
+      "duration_ms": 65000,
+      "sha256": "bf6d1a35e5c14c420a63238af8a31154b50603624cafa723a10af8f2b5de43ae",
+      "size_bytes": 1408832,
+      "sample_sha256": "85cf1f679534dfaff42b99f8ee3687a4fa252d90067a3d5c6b66091edc6810e4"
+    },
+    "segments": [
+      {
+        "old_start_ms": 0,
+        "old_end_ms": 18000,
+        "new_start_ms": 18000,
+        "new_end_ms": 36000,
+        "score": 0.9985
+      },
+      {
+        "old_start_ms": 2000,
+        "old_end_ms": 9000,
+        "new_start_ms": 58000,
+        "new_end_ms": 65000,
+        "score": 0.9984
+      },
+      {
+        "old_start_ms": 23000,
+        "old_end_ms": 30750,
+        "new_start_ms": 36000,
+        "new_end_ms": 43750,
+        "score": 0.9984
+      },
+      {
+        "old_start_ms": 35000,
+        "old_end_ms": 43000,
+        "new_start_ms": 4000,
+        "new_end_ms": 12000,
+        "score": 0.9986
+      },
+      {
+        "old_start_ms": 46000,
+        "old_end_ms": 52500,
+        "new_start_ms": 47000,
+        "new_end_ms": 53500,
+        "score": 0.9985
+      },
+      {
+        "old_start_ms": 52750,
+        "old_end_ms": 57000,
+        "new_start_ms": 53750,
+        "new_end_ms": 58000,
+        "score": 0.9974
+      }
+    ],
+    "method": {
+      "name": "visual-sequence-v1",
+      "boundary_resolution_ms": 250,
+      "score": "1 minus mean absolute luminance and color feature error divided by 255",
+      "limits": "Constant playback speed; short, still, or visually indistinct footage can remain unmapped."
+    },
+    "audio": {
+      "method": "mono-spectral-change-v1",
+      "status": "compared",
+      "differences": [],
+      "minimum_difference_ms": 750,
+      "compared_pair_ms": 51500
+    }
+  },
+  "tracks": [
+    {
+      "name": "en.srt",
+      "kind": "srt",
+      "items": [
+        {
+          "id": "1",
+          "text": "This blade has a dark past.",
+          "start_ms": 3250,
+          "end_ms": 6500,
+          "status": "ambiguous",
+          "candidates": [
+            {
+              "start_ms": 21250,
+              "end_ms": 24500
+            },
+            {
+              "start_ms": 59250,
+              "end_ms": 62500
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "It has shed much innocent blood.",
+          "start_ms": 7800,
+          "end_ms": 11800,
+          "status": "crossing",
+          "candidates": [
+            {
+              "start_ms": 25800,
+              "end_ms": 29800
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "You're a fool for traveling alone,\nso completely unprepared.",
+          "start_ms": 14000,
+          "end_ms": 17450,
+          "status": "mapped",
+          "candidates": [
+            {
+              "start_ms": 32000,
+              "end_ms": 35450
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "You're lucky your blood's still flowing.",
+          "start_ms": 17750,
+          "end_ms": 20800,
+          "status": "crossing",
+          "candidates": []
+        },
+        {
+          "id": "5",
+          "text": "Thank you.",
+          "start_ms": 21250,
+          "end_ms": 22300,
+          "status": "unmatched",
+          "candidates": []
+        },
+        {
+          "id": "6",
+          "text": "So...",
+          "start_ms": 23500,
+          "end_ms": 25000,
+          "status": "mapped",
+          "candidates": [
+            {
+              "start_ms": 36500,
+              "end_ms": 38000
+            }
+          ]
+        },
+        {
+          "id": "7",
+          "text": "What brings you to\nthe land of the gatekeepers?",
+          "start_ms": 25400,
+          "end_ms": 29800,
+          "status": "mapped",
+          "candidates": [
+            {
+              "start_ms": 38400,
+              "end_ms": 42800
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "text": "I'm searching for someone.",
+          "start_ms": 31000,
+          "end_ms": 33500,
+          "status": "unmatched",
+          "candidates": []
+        },
+        {
+          "id": "9",
+          "text": "Someone very dear?\nA kindred spirit?",
+          "start_ms": 34000,
+          "end_ms": 38200,
+          "status": "crossing",
+          "candidates": []
+        },
+        {
+          "id": "10",
+          "text": "A dragon.",
+          "start_ms": 39400,
+          "end_ms": 41000,
+          "status": "mapped",
+          "candidates": [
+            {
+              "start_ms": 8400,
+              "end_ms": 10000
+            }
+          ]
+        },
+        {
+          "id": "11",
+          "text": "A dangerous quest for a lone hunter.",
+          "start_ms": 44850,
+          "end_ms": 47750,
+          "status": "crossing",
+          "candidates": []
+        },
+        {
+          "id": "12",
+          "text": "I've been alone for\nas long as I can remember.",
+          "start_ms": 48950,
+          "end_ms": 51870,
+          "status": "mapped",
+          "candidates": [
+            {
+              "start_ms": 49950,
+              "end_ms": 52870
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "es.srt",
+      "kind": "srt",
+      "items": [
+        {
+          "id": "1",
+          "text": "Esta hoja tiene un pasado oscuro.",
+          "start_ms": 3250,
+          "end_ms": 6500,
+          "status": "ambiguous",
+          "candidates": [
+            {
+              "start_ms": 21250,
+              "end_ms": 24500
+            },
+            {
+              "start_ms": 59250,
+              "end_ms": 62500
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Ha derramado mucha sangre inocente.",
+          "start_ms": 7800,
+          "end_ms": 11800,
+          "status": "crossing",
+          "candidates": [
+            {
+              "start_ms": 25800,
+              "end_ms": 29800
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Eres una tonta por viajar sola,\nsin ninguna preparación.",
+          "start_ms": 14000,
+          "end_ms": 17450,
+          "status": "mapped",
+          "candidates": [
+            {
+              "start_ms": 32000,
+              "end_ms": 35450
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Tienes suerte de que aún\ncorra sangre por tus venas.",
+          "start_ms": 17750,
+          "end_ms": 20800,
+          "status": "crossing",
+          "candidates": []
+        },
+        {
+          "id": "5",
+          "text": "Gracias.",
+          "start_ms": 21250,
+          "end_ms": 22300,
+          "status": "unmatched",
+          "candidates": []
+        },
+        {
+          "id": "6",
+          "text": "Entonces...",
+          "start_ms": 23500,
+          "end_ms": 25000,
+          "status": "mapped",
+          "candidates": [
+            {
+              "start_ms": 36500,
+              "end_ms": 38000
+            }
+          ]
+        },
+        {
+          "id": "7",
+          "text": "Qué te trae a la tierra\nde los guardianes?",
+          "start_ms": 25400,
+          "end_ms": 29800,
+          "status": "mapped",
+          "candidates": [
+            {
+              "start_ms": 38400,
+              "end_ms": 42800
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "text": "Estoy buscando a alguien.",
+          "start_ms": 31000,
+          "end_ms": 33500,
+          "status": "unmatched",
+          "candidates": []
+        },
+        {
+          "id": "9",
+          "text": "Alguien muy querido?\nUn alma gemela?",
+          "start_ms": 34000,
+          "end_ms": 38200,
+          "status": "crossing",
+          "candidates": []
+        },
+        {
+          "id": "10",
+          "text": "Un dragón.",
+          "start_ms": 39400,
+          "end_ms": 41000,
+          "status": "mapped",
+          "candidates": [
+            {
+              "start_ms": 8400,
+              "end_ms": 10000
+            }
+          ]
+        },
+        {
+          "id": "11",
+          "text": "Una aventura peligrosa\npara una cazadora solitaria.",
+          "start_ms": 44850,
+          "end_ms": 47750,
+          "status": "crossing",
+          "candidates": []
+        },
+        {
+          "id": "12",
+          "text": "He estado sola desde\nque tengo memoria.",
+          "start_ms": 48950,
+          "end_ms": 51870,
+          "status": "mapped",
+          "candidates": [
+            {
+              "start_ms": 49950,
+              "end_ms": 52870
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "notes.json",
+      "kind": "notes",
+      "items": [
+        {
+          "id": "mix-01",
+          "text": "Check the dialogue level on the first line.",
+          "start_ms": 3300,
+          "end_ms": 6200,
+          "status": "ambiguous",
+          "candidates": [
+            {
+              "start_ms": 21300,
+              "end_ms": 24200
+            },
+            {
+              "start_ms": 59300,
+              "end_ms": 62200
+            }
+          ]
+        },
+        {
+          "id": "edit-02",
+          "text": "Let the reaction play through the end of this line.",
+          "start_ms": 17750,
+          "end_ms": 20800,
+          "status": "crossing",
+          "candidates": []
+        },
+        {
+          "id": "sub-03",
+          "text": "Check subtitle readability on the short reply.",
+          "start_ms": 21250,
+          "end_ms": 22300,
+          "status": "unmatched",
+          "candidates": []
+        },
+        {
+          "id": "grade-04",
+          "text": "Match the warmth of the close-up.",
+          "start_ms": 31200,
+          "end_ms": 33300,
+          "status": "unmatched",
+          "candidates": []
+        }
+      ]
+    }
+  ],
+  "media": {
+    "old": "demo/original.mp4",
+    "new": "demo/recut.mp4"
+  },
+  "credit": "Sintel excerpts and adapted subtitles · © copyright Blender Foundation | durian.blender.org · CC BY 3.0",
+  "credit_url": "https://durian.blender.org/sharing/"
+}
